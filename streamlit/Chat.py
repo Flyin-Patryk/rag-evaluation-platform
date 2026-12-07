@@ -10,9 +10,6 @@ from rag_project.app.services import (
     process_document,
 )
 
-# -----------------------------------------
-# REST API
-# -----------------------------------------
 
 def upload_pdf(file):
     """Przetwarza PDF bezpośrednio przez service."""
