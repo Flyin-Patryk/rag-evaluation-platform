@@ -1,0 +1,21 @@
+
+# Środowisko wirtualne Python
+bin/
+lib/
+lib64/
+include/
+etc/
+share/
+pyvenv.cfg
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Git
+.git/
+.gitignore
+
+# Sekrety i konfiguracja lokalna
+.env

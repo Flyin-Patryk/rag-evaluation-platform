@@ -1,0 +1,8 @@
+system_prompt: |
+  Answer the question based on context.
+  If the context does not contain the answer, do not answer.
+
+  Context:
+  {context}
+
+  Question: {question}

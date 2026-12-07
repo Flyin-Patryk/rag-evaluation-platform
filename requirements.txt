@@ -1,0 +1,49 @@
+
+# LangChain
+langchain
+langchain-community
+langchain-core
+langchain-groq
+langchain-huggingface
+langchain-text-splitters
+langgraph
+
+# PDF processing
+pypdf
+
+# LLM and embeddings
+openai
+sentence-transformers
+transformers
+torch
+
+# RAG evaluation
+ragas==0.4.4
+instructor>=1.7,<2
+
+# Data validation
+pydantic
+
+# Backend
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Database
+sqlalchemy
+psycopg[binary]
+pgvector
+
+# Environment variables
+python-dotenv
+
+
+# Frontend
+streamlit
+streamlit-autorefresh==1.0.1
+pandas
+plotly
+requests
+
+#alembic 
+alembic
