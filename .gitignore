@@ -1,37 +1,46 @@
-bin
-lib
-lib64
-pyvenv.cfg
-share
-.env
-include
-etc
-__pycache__/
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
 
+# Python virtual environments
+venv/
+.venv/
+env/
+bin/
+lib/
+lib64
+include/
+etc/
+share/
+pyvenv.cfg
+
+# Python cache and compiled files
 __pycache__/
 *.py[cod]
 *.pyo
 *.pyd
+
+# Testing and code quality
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.coverage
+htmlcov/
 
-.venv/
-venv/
-env/
-
-.env
-.env.*
-!.env.example
-
+# IDE and editors
 .vscode/
 .idea/
 
+# OS files
 .DS_Store
 Thumbs.db
 
+# Logs and temporary files
 *.tmp
 *.log
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
